@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WordMaster</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/script.js" defer></script>
+</head>
+
+<body id="game">
+  <main class="container">
+    <a href="index.html" class="home">
+      <img src="img/arrowleft.png" class="home" />
+    </a>
+    <h2>Gæt det skjulte ord!</h2>
+    <p id="message"></p>
+
+    <div class="stats">
+      <div class="stat-card">
+        <span class="stat-label">Nuværende Streak</span>
+        <span id="currentStreak">0</span>
+      </div>
+
+      <div class="stat-card">
+        <span class="stat-label">Bedste Streak</span>
+        <span id="bestStreak">0</span>
+      </div>
+    </div>
+
+    <div class="gameArea">
+
+      <div class="answerContainer"></div>
+
+      <div id="letterTracker"></div>
+
+    </div>
+
+    <button id="submit">Tjek ord</button>
+  </main>
+</body>
+
+</html>

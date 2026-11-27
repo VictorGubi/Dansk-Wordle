@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WordMaster</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body id="index">
+    <div class="container">
+      <h1>WORDMASTER</h1>
+
+      <p class="description">
+        Velkommen til WordMaster! 
+        Din mission er at gætte det skjulte ord, før du løber tør for forsøg. 
+        Hver gæt giver dig ledetråde om, hvilke bogstaver der er korrekte.
+      </p>
+
+      <div class="legend">
+        <div class="legend-item">
+          <div class="tile green">A</div>
+          <p>Korrekt bogstav på korrekt position</p>
+        </div>
+
+        <div class="legend-item">
+          <div class="tile yellow">A</div>
+          <p>Korrekt bogstav på forkert position</p>
+        </div>
+
+        <div class="legend-item">
+          <div class="tile gray">A</div>
+          <p>Bogstavet er ikke i ordet</p>
+        </div>
+      </div>
+
+      <button id="startGame" onclick="window.location.href = 'game.html'">Start Spil</button>
+    </div>
+  </body>
+</html>
