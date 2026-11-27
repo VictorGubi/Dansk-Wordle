@@ -1,5 +1,5 @@
 [
-    "abele","aften","alder","alene","altid",
+    "abele","aften","alder","alene",
     "anden","andet","anger","anker","appel",
     "arena","armen","arvet","asker","atlas",
     "bager","banan","baron","bedre","begge",
@@ -32,9 +32,9 @@
     "konge","korps","krage","kraft","krone",
     "krybe","kunst","kurve","kæmpe","køber",
     "kører",
-    "lager","lakse","lampe","lande","lange",
+    "lager","lakse","lampe","lande",
     "laser","leder","lejre","lette","level",
-    "ligge","lille","linie","lokal","lukke",
+    "ligge","linie","lokal","lukke",
     "lunde","lyder","lyset","lægge","lærer",
     "løber","løfte",
     "maden","magte","maler","mande","masse",
@@ -42,7 +42,7 @@
     "mobil","modig","motor","mulde","mulig",
     "murer","musik","mynte","måler","måske",
     "møder",
-    "navne","neder","nogen","nyder","nærme",
+    "navne","neder","nogen","nærme",
     "nøgle",
     "oasen","orden","organ",
     "pakke","panel","papir","perle","piger",
@@ -74,5 +74,85 @@
     "zebra",
     "æbler","ældre","ærlig",
     "ønske","ørken",
-    "åbner","årene","årsag"
+    "åbner","årene","årsag",
+    "advar","aftal","agurk","aktie","alarm",
+    "altid","amper","ansat","april",
+    "arkiv","avler",
+
+    "balje","banke","basse","bevis","bjerg",
+    "bjørn","blank","blink","blæse","bogen",
+    "bokse","bonde","borer",
+
+    "celle","chili","cider","cirka","civil",
+
+    "debut","deling","diode","domme","doven",
+    "dufte","dyner",
+
+    "ebben","edder","eksil",
+    "elgen","elver","endnu",
+
+    "fange","femte","ferie","fiber",
+    "finne","fluer","fløde","fordi","frisk",
+    "frost","fruen","funde","fyret","fyrer",
+
+    "gaden","galop","garve","genie",
+    "gjort","glimt","gnide","grebe","grynt",
+    "guder","gyden","gyser","gytte",
+
+    "hakke","hamre","harpe","heder","hedte",
+    "hejse","hulet","hyrde","hænge","høste",
+
+    "ideal","ilden","indre","ingen","islag",
+
+    "jakke","jamen","jolle","jubel","julen",
+
+    "kabel","kakao","kappe","karry","kendt",
+    "kerne","kilde","kirke","kjole","klint",
+    "kloge","klynk","knald","koala","kokke",
+    "krans","kridt","krise","kulde","kuske",
+    "kødet",
+
+    "laden","lagre","lange","larve","legat",
+    "lille","lomme","loven","luner",
+    "lydig","lykke","lynte","længe","løgne",
+
+    "makre","mands","marer","media","melon",
+    "messe","milde","miner","moden","modet",
+    "mokka","molen","måned","mørke",
+
+    "nakke","natur","netop","nikke","norme",
+    "nutid","nyder",
+
+    "oblat","opera","optog",
+
+    "parat","penge","pille","pilot","pokal",
+    "poler","pulje","pyton",
+
+    "raket","regne","rifle","riget",
+    "rimen","ritus","ruten","ryger","ryste",
+
+    "sadel","sakke","salme","satin","segne",
+    "senge","skarp","skema","skjul","skyer",
+    "slank","smede","smukt","snart","snøre",
+    "solgt","sovse","spids","spild","spion",
+    "stang","start","stegt","stump","svagt",
+    "svamp","svend","svigt","sving","sylen",
+    "sæson","sølle",
+
+    "taber","taget","tapet","tekst","tenor",
+    "tiden","titel","tjene","tramp","trend",
+    "trold","trope","truss","tvang","tvist",
+
+    "ulden","umami","ungen","urene",
+    "udtog",
+
+    "vadet","valse","varig","vegne","vejle",
+    "velur","vifte","vigør","vikar","vinen",
+    "virke","vital","voven","vugge",
+
+    "yacht",
+
+    "ægtes","ærgre","ærter",
+
+    "ømhed","ørred"
 ]
